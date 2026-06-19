@@ -4,6 +4,7 @@
 
 #main-container {
     height: 100vh;
+    width: 100vw;
 }
 
 .header {
@@ -177,5 +178,15 @@ cite {
 
 .signup-section button {
     border: 1px solid #E5E7Eb;
+
+}
+
+footer {
+    background-color: #1F2937;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        padding: 25px 200px;
 
 }
